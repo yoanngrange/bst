@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T20:40:45.637Z",
+  "fetchedAt": "2026-11-29T20:43:01.730Z",
   "stops": {
     "MGIN1": [
       {
@@ -71,7 +71,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-11-29T21:40:23.536817346+01:00",
+        "RecordedAtTime": "2026-11-29T21:42:03.546123669+01:00",
         "ItemIdentifier": "3-MGIN1-A-2026-11-29T22:07+01:00[Europe/Paris]"
       },
       {
@@ -287,7 +287,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-11-29T21:40:33.538115609+01:00",
+        "RecordedAtTime": "2026-11-29T21:42:03.546132284+01:00",
         "ItemIdentifier": "3-MGIN1-A-2026-11-29T22:37+01:00[Europe/Paris]"
       },
       {
@@ -410,6 +410,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Neustrie",
@@ -417,10 +418,13 @@
               }
             ],
             "AimedArrivalTime": "2026-11-29T21:42:00+01:00",
-            "ExpectedArrivalTime": "2026-11-29T21:44:13+01:00",
+            "ExpectedArrivalTime": "2026-11-29T21:43:40+01:00",
             "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-11-29T21:42:00+01:00",
-            "ExpectedDepartureTime": "2026-11-29T21:44:13+01:00",
+            "ExpectedDepartureTime": "2026-11-29T21:43:40+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -433,7 +437,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-11-29T21:37:33.515602474+01:00",
+        "RecordedAtTime": "2026-11-29T21:42:53.55165192+01:00",
         "ItemIdentifier": "3-MGIN2-R-2026-11-29T21:42+01:00[Europe/Paris]"
       },
       {
@@ -2115,6 +2119,78 @@
             "DataFrameRef": {
               "value": "any"
             },
+            "DatedVehicleJourneyRef": "53855442-CR_26_27-NT27BA27-Dimanche-01"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Hangar à Bananes - Gare Sud",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "GSSU4"
+          },
+          "DestinationName": [
+            {
+              "value": "Gare Sud",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Gare Sud",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Gare Sud",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-11-29T23:40:00+01:00",
+            "ExpectedArrivalTime": "2026-11-29T23:40:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-11-29T23:40:00+01:00",
+            "ExpectedDepartureTime": "2026-11-29T23:40:00+01:00",
+            "StopPointRef": {
+              "value": "RPBL4"
+            },
+            "Order": 5,
+            "StopPointName": [
+              {
+                "value": "République",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-11-29T21:41:04.373020127+01:00",
+        "ItemIdentifier": "5-RPBL4-R-2026-11-29T23:40+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "RPBL4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "5"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
             "DatedVehicleJourneyRef": "53855355-CR_26_27-NT27BA27-Dimanche-01"
           },
           "VehicleMode": [
@@ -2318,82 +2394,6 @@
         },
         "RecordedAtTime": "2026-11-29T20:46:32.983502137+01:00",
         "ItemIdentifier": "5-RPBL4-R-2026-11-29T22:40+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "RPBL4"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "5"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "53855367-CR_26_27-NT27BA27-Dimanche-01"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Hangar à Bananes - Gare Sud",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "GSSU4"
-          },
-          "DestinationName": [
-            {
-              "value": "Gare Sud",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Gare Sud",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "VehicleAtStop": true,
-            "DestinationDisplay": [
-              {
-                "value": "Gare Sud",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-11-29T21:40:00+01:00",
-            "ExpectedArrivalTime": "2026-11-29T21:41:06+01:00",
-            "ArrivalStatus": "delayed",
-            "ArrivalProximityText": {
-              "value": "Départ proche"
-            },
-            "AimedDepartureTime": "2026-11-29T21:40:00+01:00",
-            "ExpectedDepartureTime": "2026-11-29T21:41:06+01:00",
-            "StopPointRef": {
-              "value": "RPBL4"
-            },
-            "Order": 5,
-            "StopPointName": [
-              {
-                "value": "République",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-11-29T21:40:34.369290597+01:00",
-        "ItemIdentifier": "5-RPBL4-R-2026-11-29T21:40+01:00[Europe/Paris]"
       }
     ],
     "RPBL1": [],
@@ -2559,7 +2559,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "53853672-CR_26_27-NW27BA17-Dimanche-00"
+            "DatedVehicleJourneyRef": "53853670-CR_26_27-NW27BA17-Dimanche-00"
           },
           "VehicleMode": [
             "tram"
@@ -2576,7 +2576,7 @@
             }
           ],
           "DestinationRef": {
-            "value": "MPAU2"
+            "value": "MPAU1"
           },
           "DestinationName": [
             {
@@ -2599,11 +2599,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-11-29T22:14:00+01:00",
-            "ExpectedArrivalTime": "2026-11-29T22:14:00+01:00",
+            "AimedArrivalTime": "2026-11-29T21:59:00+01:00",
+            "ExpectedArrivalTime": "2026-11-29T21:59:00+01:00",
             "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-11-29T22:14:00+01:00",
-            "ExpectedDepartureTime": "2026-11-29T22:14:00+01:00",
+            "AimedDepartureTime": "2026-11-29T21:59:00+01:00",
+            "ExpectedDepartureTime": "2026-11-29T21:59:00+01:00",
             "StopPointRef": {
               "value": "DIDE1"
             },
@@ -2616,8 +2616,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-11-29T21:40:33.536780688+01:00",
-        "ItemIdentifier": "3-DIDE1-A-2026-11-29T22:14+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-11-29T21:42:53.551927193+01:00",
+        "ItemIdentifier": "3-DIDE1-A-2026-11-29T21:59+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -2631,7 +2631,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "53853668-CR_26_27-NW27BA17-Dimanche-00"
+            "DatedVehicleJourneyRef": "53853674-CR_26_27-NW27BA17-Dimanche-00"
           },
           "VehicleMode": [
             "tram"
@@ -2648,7 +2648,7 @@
             }
           ],
           "DestinationRef": {
-            "value": "MPAU2"
+            "value": "MPAU1"
           },
           "DestinationName": [
             {
@@ -2671,11 +2671,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-11-29T21:44:00+01:00",
-            "ExpectedArrivalTime": "2026-11-29T21:44:29+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-11-29T21:44:00+01:00",
-            "ExpectedDepartureTime": "2026-11-29T21:44:29+01:00",
+            "AimedArrivalTime": "2026-11-29T22:29:00+01:00",
+            "ExpectedArrivalTime": "2026-11-29T22:29:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-11-29T22:29:00+01:00",
+            "ExpectedDepartureTime": "2026-11-29T22:29:00+01:00",
             "StopPointRef": {
               "value": "DIDE1"
             },
@@ -2688,8 +2688,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-11-29T21:40:33.536760717+01:00",
-        "ItemIdentifier": "3-DIDE1-A-2026-11-29T21:44+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-11-29T21:42:53.551946774+01:00",
+        "ItemIdentifier": "3-DIDE1-A-2026-11-29T22:29+01:00[Europe/Paris]"
       }
     ],
     "LHOU1": [],
@@ -2764,7 +2764,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-11-29T21:40:43.537207449+01:00",
+        "RecordedAtTime": "2026-11-29T21:42:53.552899985+01:00",
         "ItemIdentifier": "3-TROC1-A-2026-11-29T22:28+01:00[Europe/Paris]"
       },
       {
@@ -2836,7 +2836,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-11-29T21:40:43.537197868+01:00",
+        "RecordedAtTime": "2026-11-29T21:42:53.552880955+01:00",
         "ItemIdentifier": "3-TROC1-A-2026-11-29T21:58+01:00[Europe/Paris]"
       }
     ]
