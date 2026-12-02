@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T14:10:24.478Z",
+  "fetchedAt": "2026-12-02T14:10:43.309Z",
   "stops": {
     "MGIN1": [
       {
@@ -480,6 +480,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Marcel Paul",
@@ -487,10 +488,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-02T15:08:00+01:00",
-            "ExpectedArrivalTime": "2026-12-02T15:12:00+01:00",
+            "ExpectedArrivalTime": "2026-12-02T15:11:14+01:00",
             "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-02T15:08:00+01:00",
-            "ExpectedDepartureTime": "2026-12-02T15:12:00+01:00",
+            "ExpectedDepartureTime": "2026-12-02T15:11:14+01:00",
             "StopPointRef": {
               "value": "MGIN1"
             },
@@ -503,7 +507,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-02T15:06:56.589404796+01:00",
+        "RecordedAtTime": "2026-12-02T15:10:36.612818182+01:00",
         "ItemIdentifier": "3-MGIN1-A-2026-12-02T15:08+01:00[Europe/Paris]"
       },
       {
@@ -634,13 +638,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-02T15:07:00+01:00",
-            "ExpectedArrivalTime": "2026-12-02T15:11:00+01:00",
+            "ExpectedArrivalTime": "2026-12-02T15:10:42+01:00",
             "ArrivalStatus": "delayed",
             "ArrivalProximityText": {
               "value": "Départ proche"
             },
             "AimedDepartureTime": "2026-12-02T15:07:00+01:00",
-            "ExpectedDepartureTime": "2026-12-02T15:11:00+01:00",
+            "ExpectedDepartureTime": "2026-12-02T15:10:42+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -653,7 +657,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-02T15:10:16.390953292+01:00",
+        "RecordedAtTime": "2026-12-02T15:10:36.39302208+01:00",
         "ItemIdentifier": "2-MGIN2-R-2026-12-02T15:07+01:00[Europe/Paris]"
       },
       {
@@ -2315,82 +2319,6 @@
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
-            "value": "36"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "53341437-CR_26_27-HT27BE23-Mercredi-05"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Greneraie - Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "XJAN1"
-          },
-          "DestinationName": [
-            {
-              "value": "Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "VehicleAtStop": true,
-            "DestinationDisplay": [
-              {
-                "value": "Croix Jeannette",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-02T15:10:00+01:00",
-            "ExpectedArrivalTime": "2026-12-02T15:10:06+01:00",
-            "ArrivalStatus": "delayed",
-            "ArrivalProximityText": {
-              "value": "Départ proche"
-            },
-            "AimedDepartureTime": "2026-12-02T15:10:00+01:00",
-            "ExpectedDepartureTime": "2026-12-02T15:10:06+01:00",
-            "StopPointRef": {
-              "value": "GNRA4"
-            },
-            "Order": 1,
-            "StopPointName": [
-              {
-                "value": "Greneraie",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-02T15:10:09.164698281+01:00",
-        "ItemIdentifier": "36-GNRA4-R-2026-12-02T15:10+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "GNRA4"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
             "value": "E8"
           },
           "FramedVehicleJourneyRef": {
@@ -2672,6 +2600,78 @@
         },
         "RecordedAtTime": "2026-12-02T14:10:36.775415821+01:00",
         "ItemIdentifier": "38-GNRA4-R-2026-12-02T15:30+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "GNRA4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "36"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "53341438-CR_26_27-HT27BE23-Mercredi-05"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Greneraie - Croix Jeannette",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "XJAN1"
+          },
+          "DestinationName": [
+            {
+              "value": "Croix Jeannette",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Croix Jeannette",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Croix Jeannette",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-02T16:26:00+01:00",
+            "ExpectedArrivalTime": "2026-12-02T16:26:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-02T16:26:00+01:00",
+            "ExpectedDepartureTime": "2026-12-02T16:26:00+01:00",
+            "StopPointRef": {
+              "value": "GNRA4"
+            },
+            "Order": 1,
+            "StopPointName": [
+              {
+                "value": "Greneraie",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-02T15:10:39.173131307+01:00",
+        "ItemIdentifier": "36-GNRA4-R-2026-12-02T16:26+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -3699,7 +3699,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "54039693-CR_26_27-HT27BE23-Mercredi-05"
+            "DatedVehicleJourneyRef": "54041034-CR_26_27-HT27BE23-Mercredi-05"
           },
           "VehicleMode": [
             "bus"
@@ -3739,11 +3739,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-02T15:14:00+01:00",
-            "ExpectedArrivalTime": "2026-12-02T15:11:43+01:00",
-            "ArrivalStatus": "early",
-            "AimedDepartureTime": "2026-12-02T15:14:00+01:00",
-            "ExpectedDepartureTime": "2026-12-02T15:11:43+01:00",
+            "AimedArrivalTime": "2026-12-02T16:35:00+01:00",
+            "ExpectedArrivalTime": "2026-12-02T16:35:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-02T16:35:00+01:00",
+            "ExpectedDepartureTime": "2026-12-02T16:35:00+01:00",
             "StopPointRef": {
               "value": "RPBL1"
             },
@@ -3756,8 +3756,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-02T15:05:39.128073302+01:00",
-        "ItemIdentifier": "26-RPBL1-R-2026-12-02T15:14+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-12-02T15:10:39.163159999+01:00",
+        "ItemIdentifier": "26-RPBL1-R-2026-12-02T16:35+01:00[Europe/Paris]"
       }
     ],
     "GALH2": [
@@ -4632,6 +4632,78 @@
     ],
     "DIDE5": [],
     "TROC1": [
+      {
+        "MonitoringRef": {
+          "value": "TROC1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "3"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "50080690-CR_26_27-HW27BE13-Mercredi-00"
+          },
+          "VehicleMode": [
+            "tram"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Marcel Paul - Neustrie",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "MPAU2"
+          },
+          "DestinationName": [
+            {
+              "value": "Marcel Paul",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Marcel Paul",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Marcel Paul",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-02T15:27:00+01:00",
+            "ExpectedArrivalTime": "2026-12-02T15:27:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-02T15:27:00+01:00",
+            "ExpectedDepartureTime": "2026-12-02T15:27:00+01:00",
+            "StopPointRef": {
+              "value": "TROC1"
+            },
+            "Order": 5,
+            "StopPointName": [
+              {
+                "value": "Trocardière",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-02T15:10:36.612757092+01:00",
+        "ItemIdentifier": "3-TROC1-A-2026-12-02T15:27+01:00[Europe/Paris]"
+      },
       {
         "MonitoringRef": {
           "value": "TROC1"
