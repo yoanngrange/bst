@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T18:31:14.105Z",
+  "fetchedAt": "2026-12-09T18:35:38.154Z",
   "stops": {
     "MGIN1": [
       {
@@ -48,6 +48,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Orvault Grand Val",
@@ -55,10 +56,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:35:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:35:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-09T19:36:24+01:00",
+            "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-09T19:35:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:35:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:36:24+01:00",
             "StopPointRef": {
               "value": "MGIN1"
             },
@@ -71,7 +75,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:12:10.689420079+01:00",
+        "RecordedAtTime": "2026-12-09T19:35:31.829798776+01:00",
         "ItemIdentifier": "2-MGIN1-A-2026-12-09T19:35+01:00[Europe/Paris]"
       },
       {
@@ -368,6 +372,78 @@
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
+            "value": "3"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "53417775-CR_26_27-FW27BE13-Mercredi-01"
+          },
+          "VehicleMode": [
+            "tram"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Marcel Paul - Neustrie",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "MPAU2"
+          },
+          "DestinationName": [
+            {
+              "value": "Marcel Paul",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Marcel Paul",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Marcel Paul",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-09T19:54:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:54:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-09T19:54:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:54:00+01:00",
+            "StopPointRef": {
+              "value": "MGIN1"
+            },
+            "Order": 11,
+            "StopPointName": [
+              {
+                "value": "Mangin",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-09T19:33:49.821849657+01:00",
+        "ItemIdentifier": "3-MGIN1-A-2026-12-09T19:54+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "MGIN1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
             "value": "2"
           },
           "FramedVehicleJourneyRef": {
@@ -487,10 +563,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:39:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:39:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-09T19:37:54+01:00",
+            "ArrivalStatus": "early",
             "AimedDepartureTime": "2026-12-09T19:39:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:39:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:37:54+01:00",
             "StopPointRef": {
               "value": "MGIN1"
             },
@@ -503,12 +579,14 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:15:19.707097+01:00",
+        "RecordedAtTime": "2026-12-09T19:31:59.811705611+01:00",
         "ItemIdentifier": "3-MGIN1-A-2026-12-09T19:39+01:00[Europe/Paris]"
-      },
+      }
+    ],
+    "MGIN2": [
       {
         "MonitoringRef": {
-          "value": "MGIN1"
+          "value": "MGIN2"
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
@@ -518,7 +596,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "53417678-CR_26_27-FW27BE13-Mercredi-01"
+            "DatedVehicleJourneyRef": "53417687-CR_26_27-FW27BE13-Mercredi-01"
           },
           "VehicleMode": [
             "tram"
@@ -531,21 +609,21 @@
           ],
           "DirectionName": [
             {
-              "value": "A"
+              "value": "R"
             }
           ],
           "DestinationRef": {
-            "value": "MPAU2"
+            "value": "NETR2"
           },
           "DestinationName": [
             {
-              "value": "Marcel Paul",
+              "value": "Neustrie",
               "lang": "fr"
             }
           ],
           "VehicleJourneyName": [
             {
-              "value": "Marcel Paul",
+              "value": "Neustrie",
               "lang": "fr"
             }
           ],
@@ -554,19 +632,19 @@
           "MonitoredCall": {
             "DestinationDisplay": [
               {
-                "value": "Marcel Paul",
+                "value": "Neustrie",
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-09T19:32:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:33:04+01:00",
+            "AimedArrivalTime": "2026-12-09T19:52:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:58:05+01:00",
             "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-09T19:32:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:33:04+01:00",
+            "AimedDepartureTime": "2026-12-09T19:52:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:58:05+01:00",
             "StopPointRef": {
-              "value": "MGIN1"
+              "value": "MGIN2"
             },
-            "Order": 11,
+            "Order": 22,
             "StopPointName": [
               {
                 "value": "Mangin",
@@ -575,11 +653,9 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:29:19.790520142+01:00",
-        "ItemIdentifier": "3-MGIN1-A-2026-12-09T19:32+01:00[Europe/Paris]"
-      }
-    ],
-    "MGIN2": [
+        "RecordedAtTime": "2026-12-09T19:32:59.817438026+01:00",
+        "ItemIdentifier": "3-MGIN2-R-2026-12-09T19:52+01:00[Europe/Paris]"
+      },
       {
         "MonitoringRef": {
           "value": "MGIN2"
@@ -633,10 +709,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:40:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:43:06+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:44:09+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:40:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:43:06+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:44:09+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -649,7 +725,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:27:01.77772057+01:00",
+        "RecordedAtTime": "2026-12-09T19:34:11.820859487+01:00",
         "ItemIdentifier": "2-MGIN2-R-2026-12-09T19:40+01:00[Europe/Paris]"
       },
       {
@@ -664,7 +740,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "51802063-CR_26_27-FW27BE13-Mercredi-01-0010000"
+            "DatedVehicleJourneyRef": "51802067-CR_26_27-FW27BE13-Mercredi-01-0010000"
           },
           "VehicleMode": [
             "tram"
@@ -704,11 +780,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-09T19:32:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:33:22+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-09T19:32:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:33:22+01:00",
+            "AimedArrivalTime": "2026-12-09T19:48:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:47:42+01:00",
+            "ArrivalStatus": "early",
+            "AimedDepartureTime": "2026-12-09T19:48:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:47:42+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -721,8 +797,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:30:51.799969865+01:00",
-        "ItemIdentifier": "2-MGIN2-R-2026-12-09T19:32+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-12-09T19:34:01.8199295+01:00",
+        "ItemIdentifier": "2-MGIN2-R-2026-12-09T19:48+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -849,10 +925,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:44:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:43:57+01:00",
-            "ArrivalStatus": "early",
+            "ExpectedArrivalTime": "2026-12-09T19:45:07+01:00",
+            "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:44:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:43:57+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:45:07+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -865,7 +941,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:28:11.785947538+01:00",
+        "RecordedAtTime": "2026-12-09T19:34:11.821455423+01:00",
         "ItemIdentifier": "2-MGIN2-R-2026-12-09T19:44+01:00[Europe/Paris]"
       },
       {
@@ -921,10 +997,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:35:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:38:23+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:37:18+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:35:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:38:23+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:37:18+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -937,7 +1013,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:30:39.798948881+01:00",
+        "RecordedAtTime": "2026-12-09T19:32:59.817414574+01:00",
         "ItemIdentifier": "3-MGIN2-R-2026-12-09T19:35+01:00[Europe/Paris]"
       },
       {
@@ -993,10 +1069,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:46:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:46:38+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:48:46+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:46:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:46:38+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:48:46+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -1009,80 +1085,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:25:49.771612688+01:00",
+        "RecordedAtTime": "2026-12-09T19:32:59.817426288+01:00",
         "ItemIdentifier": "3-MGIN2-R-2026-12-09T19:46+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "MGIN2"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "3"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "53417639-CR_26_27-FW27BE13-Mercredi-01"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Marcel Paul - Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "NETR2"
-          },
-          "DestinationName": [
-            {
-              "value": "Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Neustrie",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-09T19:30:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:32:44+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-09T19:30:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:32:44+01:00",
-            "StopPointRef": {
-              "value": "MGIN2"
-            },
-            "Order": 22,
-            "StopPointName": [
-              {
-                "value": "Mangin",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-09T19:27:59.784296362+01:00",
-        "ItemIdentifier": "3-MGIN2-R-2026-12-09T19:30+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -1164,6 +1168,81 @@
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
+            "value": "26"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "54041018-CR_26_27-FT27BE23-Mercredi-06"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Jonelière - Hôtel de Région",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "JNLI2"
+          },
+          "DestinationName": [
+            {
+              "value": "Jonelière",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Jonelière",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Jonelière",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-09T20:31:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T20:31:18+01:00",
+            "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Dernier départ"
+            },
+            "AimedDepartureTime": "2026-12-09T20:31:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T20:31:18+01:00",
+            "StopPointRef": {
+              "value": "IDNA1"
+            },
+            "Order": 5,
+            "StopPointName": [
+              {
+                "value": "Île de Nantes",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-09T19:09:48.421382652+01:00",
+        "ItemIdentifier": "26-IDNA1-A-2026-12-09T20:31+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "IDNA1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
             "value": "4"
           },
           "FramedVehicleJourneyRef": {
@@ -1211,10 +1290,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:41:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:41:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-09T19:42:16+01:00",
+            "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:41:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:41:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:42:16+01:00",
             "StopPointRef": {
               "value": "IDNA1"
             },
@@ -1227,7 +1306,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:18:19.464894313+01:00",
+        "RecordedAtTime": "2026-12-09T19:33:19.54269611+01:00",
         "ItemIdentifier": "4-IDNA1-A-2026-12-09T19:41+01:00[Europe/Paris]"
       },
       {
@@ -1386,7 +1465,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "49761771-CR_26_27-FT27BE23-Mercredi-06-0010000"
+            "DatedVehicleJourneyRef": "49761773-CR_26_27-FT27BE23-Mercredi-06-0010000"
           },
           "VehicleMode": [
             "bus"
@@ -1426,11 +1505,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-09T19:34:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:35:09+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-09T19:34:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:35:09+01:00",
+            "AimedArrivalTime": "2026-12-09T19:49:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:49:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-09T19:49:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:49:00+01:00",
             "StopPointRef": {
               "value": "IDNA1"
             },
@@ -1443,8 +1522,228 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:23:19.486206276+01:00",
+        "RecordedAtTime": "2026-12-09T19:21:49.493106291+01:00",
+        "ItemIdentifier": "4-IDNA1-A-2026-12-09T19:49+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "IDNA1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "5"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49764313-CR_26_27-FT27BE23-Mercredi-06-0010000"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Hangar à Bananes - Gare Sud",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "HBAN1"
+          },
+          "DestinationName": [
+            {
+              "value": "Hangar à Bananes",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Hangar à Bananes",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Hangar à Bananes",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-09T20:06:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T20:06:18+01:00",
+            "ArrivalStatus": "delayed",
+            "AimedDepartureTime": "2026-12-09T20:06:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T20:06:18+01:00",
+            "StopPointRef": {
+              "value": "IDNA1"
+            },
+            "Order": 7,
+            "StopPointName": [
+              {
+                "value": "Île de Nantes",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-09T19:33:49.570059269+01:00",
+        "ItemIdentifier": "5-IDNA1-A-2026-12-09T20:06+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "IDNA1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "4"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49761771-CR_26_27-FT27BE23-Mercredi-06-0010000"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Foch - Cathédrale - Porte de Vertou",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "FOCH1"
+          },
+          "DestinationName": [
+            {
+              "value": "Foch - Cathédrale",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Foch - Cathédrale",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "VehicleAtStop": true,
+            "DestinationDisplay": [
+              {
+                "value": "Foch - Cathédrale",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-09T19:34:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:36:15+01:00",
+            "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
+            "AimedDepartureTime": "2026-12-09T19:34:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:36:15+01:00",
+            "StopPointRef": {
+              "value": "IDNA1"
+            },
+            "Order": 11,
+            "StopPointName": [
+              {
+                "value": "Île de Nantes",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-09T19:35:19.575457437+01:00",
         "ItemIdentifier": "4-IDNA1-A-2026-12-09T19:34+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "IDNA1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "26"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "54039649-CR_26_27-FT27BE23-Mercredi-06"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Jonelière - Hôtel de Région",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "JNLI2"
+          },
+          "DestinationName": [
+            {
+              "value": "Jonelière",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Jonelière",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Jonelière",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-09T20:11:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T20:11:18+01:00",
+            "ArrivalStatus": "delayed",
+            "AimedDepartureTime": "2026-12-09T20:11:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T20:11:18+01:00",
+            "StopPointRef": {
+              "value": "IDNA1"
+            },
+            "Order": 5,
+            "StopPointName": [
+              {
+                "value": "Île de Nantes",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-09T18:49:18.270787887+01:00",
+        "ItemIdentifier": "26-IDNA1-A-2026-12-09T20:11+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -1571,10 +1870,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:41:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:41:18+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:42:32+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:41:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:41:18+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:42:32+01:00",
             "StopPointRef": {
               "value": "IDNA1"
             },
@@ -1587,7 +1886,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:10:18.410692655+01:00",
+        "RecordedAtTime": "2026-12-09T19:33:19.542727608+01:00",
         "ItemIdentifier": "5-IDNA1-A-2026-12-09T19:41+01:00[Europe/Paris]"
       },
       {
@@ -1661,373 +1960,6 @@
         },
         "RecordedAtTime": "2026-12-09T18:34:18.165345323+01:00",
         "ItemIdentifier": "26-IDNA1-A-2026-12-09T19:51+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "IDNA1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "26"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "54041018-CR_26_27-FT27BE23-Mercredi-06"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Jonelière - Hôtel de Région",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "JNLI2"
-          },
-          "DestinationName": [
-            {
-              "value": "Jonelière",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Jonelière",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Jonelière",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-09T20:31:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T20:31:18+01:00",
-            "ArrivalStatus": "delayed",
-            "ArrivalProximityText": {
-              "value": "Dernier départ"
-            },
-            "AimedDepartureTime": "2026-12-09T20:31:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T20:31:18+01:00",
-            "StopPointRef": {
-              "value": "IDNA1"
-            },
-            "Order": 5,
-            "StopPointName": [
-              {
-                "value": "Île de Nantes",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-09T19:09:48.421382652+01:00",
-        "ItemIdentifier": "26-IDNA1-A-2026-12-09T20:31+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "IDNA1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "4"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "49761773-CR_26_27-FT27BE23-Mercredi-06-0010000"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Foch - Cathédrale - Porte de Vertou",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "FOCH1"
-          },
-          "DestinationName": [
-            {
-              "value": "Foch - Cathédrale",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Foch - Cathédrale",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Foch - Cathédrale",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-09T19:49:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:49:00+01:00",
-            "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-12-09T19:49:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:49:00+01:00",
-            "StopPointRef": {
-              "value": "IDNA1"
-            },
-            "Order": 11,
-            "StopPointName": [
-              {
-                "value": "Île de Nantes",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-09T19:21:49.493106291+01:00",
-        "ItemIdentifier": "4-IDNA1-A-2026-12-09T19:49+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "IDNA1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "5"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "49764309-CR_26_27-FT27BE23-Mercredi-06-0010000"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Hangar à Bananes - Gare Sud",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "HBAN1"
-          },
-          "DestinationName": [
-            {
-              "value": "Hangar à Bananes",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Hangar à Bananes",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Hangar à Bananes",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-09T19:33:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:34:30+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-09T19:33:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:34:30+01:00",
-            "StopPointRef": {
-              "value": "IDNA1"
-            },
-            "Order": 7,
-            "StopPointName": [
-              {
-                "value": "Île de Nantes",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-09T19:25:19.489273597+01:00",
-        "ItemIdentifier": "5-IDNA1-A-2026-12-09T19:33+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "IDNA1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "26"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "54039649-CR_26_27-FT27BE23-Mercredi-06"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Jonelière - Hôtel de Région",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "JNLI2"
-          },
-          "DestinationName": [
-            {
-              "value": "Jonelière",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Jonelière",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Jonelière",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-09T20:11:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T20:11:18+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-09T20:11:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T20:11:18+01:00",
-            "StopPointRef": {
-              "value": "IDNA1"
-            },
-            "Order": 5,
-            "StopPointName": [
-              {
-                "value": "Île de Nantes",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-09T18:49:18.270787887+01:00",
-        "ItemIdentifier": "26-IDNA1-A-2026-12-09T20:11+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "IDNA1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "26"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "54039675-CR_26_27-FT27BE23-Mercredi-06"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Jonelière - Hôtel de Région",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "JNLI2"
-          },
-          "DestinationName": [
-            {
-              "value": "Jonelière",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Jonelière",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "VehicleAtStop": true,
-            "DestinationDisplay": [
-              {
-                "value": "Jonelière",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-09T19:31:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:30:50+01:00",
-            "ArrivalStatus": "early",
-            "ArrivalProximityText": {
-              "value": "Départ proche"
-            },
-            "AimedDepartureTime": "2026-12-09T19:31:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:30:50+01:00",
-            "StopPointRef": {
-              "value": "IDNA1"
-            },
-            "Order": 5,
-            "StopPointName": [
-              {
-                "value": "Île de Nantes",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-09T19:30:49.528804043+01:00",
-        "ItemIdentifier": "26-IDNA1-A-2026-12-09T19:31+01:00[Europe/Paris]"
       }
     ],
     "GNRA4": [
@@ -2077,6 +2009,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Aéroport",
@@ -2084,10 +2017,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:35:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:35:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-09T19:35:17+01:00",
+            "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-09T19:35:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:35:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:35:17+01:00",
             "StopPointRef": {
               "value": "GNRA4"
             },
@@ -2100,7 +2036,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T18:24:48.127635725+01:00",
+        "RecordedAtTime": "2026-12-09T19:35:19.589828448+01:00",
         "ItemIdentifier": "38-GNRA4-R-2026-12-09T19:35+01:00[Europe/Paris]"
       },
       {
@@ -2149,6 +2085,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Croix Jeannette",
@@ -2156,10 +2093,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:35:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:35:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-09T19:35:17+01:00",
+            "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-09T19:35:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:35:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:35:17+01:00",
             "StopPointRef": {
               "value": "GNRA4"
             },
@@ -2172,7 +2112,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T18:19:48.096157865+01:00",
+        "RecordedAtTime": "2026-12-09T19:35:19.589765518+01:00",
         "ItemIdentifier": "36-GNRA4-R-2026-12-09T19:35+01:00[Europe/Paris]"
       },
       {
@@ -2662,10 +2602,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:40:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:40:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-09T19:41:16+01:00",
+            "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:40:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:40:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:41:16+01:00",
             "StopPointRef": {
               "value": "BENA1"
             },
@@ -2678,7 +2618,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:16:49.459269598+01:00",
+        "RecordedAtTime": "2026-12-09T19:33:19.552920538+01:00",
         "ItemIdentifier": "4-BENA1-A-2026-12-09T19:40+01:00[Europe/Paris]"
       },
       {
@@ -2765,7 +2705,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "49761771-CR_26_27-FT27BE23-Mercredi-06-0010000"
+            "DatedVehicleJourneyRef": "49761775-CR_26_27-FT27BE23-Mercredi-06-0010000"
           },
           "VehicleMode": [
             "bus"
@@ -2805,11 +2745,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-09T19:33:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:34:09+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-09T19:33:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:34:09+01:00",
+            "AimedArrivalTime": "2026-12-09T20:08:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T20:08:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-09T20:08:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T20:08:00+01:00",
             "StopPointRef": {
               "value": "BENA1"
             },
@@ -2822,8 +2762,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:23:19.495807626+01:00",
-        "ItemIdentifier": "4-BENA1-A-2026-12-09T19:33+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-12-09T19:34:49.572342331+01:00",
+        "ItemIdentifier": "4-BENA1-A-2026-12-09T20:08+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -3242,10 +3182,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:41:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:42:19+01:00",
-            "ArrivalStatus": "delayed",
+            "ExpectedArrivalTime": "2026-12-09T19:40:44+01:00",
+            "ArrivalStatus": "early",
             "AimedDepartureTime": "2026-12-09T19:41:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:42:19+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:40:44+01:00",
             "StopPointRef": {
               "value": "RPBL1"
             },
@@ -3258,7 +3198,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:26:49.519192204+01:00",
+        "RecordedAtTime": "2026-12-09T19:32:49.542196596+01:00",
         "ItemIdentifier": "26-RPBL1-R-2026-12-09T19:41+01:00[Europe/Paris]"
       },
       {
@@ -3458,10 +3398,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:58:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:59:02+01:00",
+            "ExpectedArrivalTime": "2026-12-09T20:00:05+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:58:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:59:02+01:00",
+            "ExpectedDepartureTime": "2026-12-09T20:00:05+01:00",
             "StopPointRef": {
               "value": "RPBL1"
             },
@@ -3474,7 +3414,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:30:19.533403126+01:00",
+        "RecordedAtTime": "2026-12-09T19:34:19.562288499+01:00",
         "ItemIdentifier": "26-RPBL1-R-2026-12-09T19:58+01:00[Europe/Paris]"
       }
     ],
@@ -4112,10 +4052,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:41:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:41:13+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:42:16+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:41:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:41:13+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:42:16+01:00",
             "StopPointRef": {
               "value": "LHOU1"
             },
@@ -4128,7 +4068,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T18:45:17.241905041+01:00",
+        "RecordedAtTime": "2026-12-09T19:33:19.546877381+01:00",
         "ItemIdentifier": "30-LHOU1-R-2026-12-09T19:41+01:00[Europe/Paris]"
       },
       {
@@ -4405,10 +4345,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:39:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:41:00+01:00",
+            "ExpectedArrivalTime": "2026-12-09T19:39:58+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-09T19:39:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:41:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:39:58+01:00",
             "StopPointRef": {
               "value": "DIDE5"
             },
@@ -4421,7 +4361,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T18:29:18.150059972+01:00",
+        "RecordedAtTime": "2026-12-09T19:34:49.565360529+01:00",
         "ItemIdentifier": "30-DIDE5-A-2026-12-09T19:39+01:00[Europe/Paris]"
       },
       {
@@ -4763,6 +4703,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Marcel Paul",
@@ -4770,10 +4711,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-09T19:36:00+01:00",
-            "ExpectedArrivalTime": "2026-12-09T19:36:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-09T19:35:55+01:00",
+            "ArrivalStatus": "early",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-09T19:36:00+01:00",
-            "ExpectedDepartureTime": "2026-12-09T19:36:00+01:00",
+            "ExpectedDepartureTime": "2026-12-09T19:35:55+01:00",
             "StopPointRef": {
               "value": "TROC1"
             },
@@ -4786,7 +4730,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-09T19:17:19.719259549+01:00",
+        "RecordedAtTime": "2026-12-09T19:35:19.829563427+01:00",
         "ItemIdentifier": "3-TROC1-A-2026-12-09T19:36+01:00[Europe/Paris]"
       },
       {
