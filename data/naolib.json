@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T00:45:40.085Z",
+  "fetchedAt": "2026-12-13T00:50:50.308Z",
   "stops": {
     "MGIN1": [
       {
@@ -495,10 +495,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-13T02:03:00+01:00",
-            "ExpectedArrivalTime": "2026-12-13T02:03:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-13T02:01:59+01:00",
+            "ArrivalStatus": "early",
             "AimedDepartureTime": "2026-12-13T02:03:00+01:00",
-            "ExpectedDepartureTime": "2026-12-13T02:03:00+01:00",
+            "ExpectedDepartureTime": "2026-12-13T02:01:59+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -511,7 +511,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-13T00:47:59.89846252+01:00",
+        "RecordedAtTime": "2026-12-13T01:46:03.318142511+01:00",
         "ItemIdentifier": "2-MGIN2-R-2026-12-13T02:03+01:00[Europe/Paris]"
       },
       {
@@ -753,78 +753,6 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "49665625-CR_26_27-HT27OR26-Samedi-05"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Foch - Cathédrale - Porte de Vertou",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "FOCH1"
-          },
-          "DestinationName": [
-            {
-              "value": "Foch - Cathédrale",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Foch - Cathédrale",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Foch - Cathédrale",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-13T01:48:00+01:00",
-            "ExpectedArrivalTime": "2026-12-13T01:48:01+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-13T01:48:00+01:00",
-            "ExpectedDepartureTime": "2026-12-13T01:48:01+01:00",
-            "StopPointRef": {
-              "value": "IDNA1"
-            },
-            "Order": 11,
-            "StopPointName": [
-              {
-                "value": "Île de Nantes",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-13T00:09:15.474752222+01:00",
-        "ItemIdentifier": "4-IDNA1-A-2026-12-13T01:48+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "IDNA1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "4"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
             "DatedVehicleJourneyRef": "49665622-CR_26_27-HT27OR26-Samedi-05"
           },
           "VehicleMode": [
@@ -934,6 +862,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Hangar à Bananes",
@@ -941,10 +870,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-13T01:50:00+01:00",
-            "ExpectedArrivalTime": "2026-12-13T01:50:59+01:00",
+            "ExpectedArrivalTime": "2026-12-13T01:51:22+01:00",
             "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-13T01:50:00+01:00",
-            "ExpectedDepartureTime": "2026-12-13T01:50:59+01:00",
+            "ExpectedDepartureTime": "2026-12-13T01:51:22+01:00",
             "StopPointRef": {
               "value": "IDNA1"
             },
@@ -957,7 +889,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-13T01:43:17.157094493+01:00",
+        "RecordedAtTime": "2026-12-13T01:50:47.211309566+01:00",
         "ItemIdentifier": "5-IDNA1-A-2026-12-13T01:50+01:00[Europe/Paris]"
       },
       {
@@ -1332,27 +1264,29 @@
         },
         "RecordedAtTime": "2026-12-13T00:21:15.571425932+01:00",
         "ItemIdentifier": "4-BENA1-A-2026-12-13T02:17+01:00[Europe/Paris]"
-      },
+      }
+    ],
+    "RPBL4": [
       {
         "MonitoringRef": {
-          "value": "BENA1"
+          "value": "RPBL4"
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
-            "value": "4"
+            "value": "NS"
           },
           "FramedVehicleJourneyRef": {
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "49665625-CR_26_27-HT27OR26-Samedi-05"
+            "DatedVehicleJourneyRef": "49915023-CR_26_27-HT27OR26-Samedi-05"
           },
           "VehicleMode": [
             "bus"
           ],
           "PublishedLineName": [
             {
-              "value": "Foch - Cathédrale - Porte de Vertou",
+              "value": "Bourdonnières - Hangar à Bananes",
               "lang": "fr"
             }
           ],
@@ -1362,51 +1296,121 @@
             }
           ],
           "DestinationRef": {
-            "value": "FOCH1"
+            "value": "BODO4"
           },
           "DestinationName": [
             {
-              "value": "Foch - Cathédrale",
+              "value": "Bourdonnières",
               "lang": "fr"
             }
           ],
           "VehicleJourneyName": [
             {
-              "value": "Foch - Cathédrale",
+              "value": "Bourdonnières",
               "lang": "fr"
             }
           ],
           "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
+          "Monitored": false,
           "MonitoredCall": {
             "DestinationDisplay": [
               {
-                "value": "Foch - Cathédrale",
+                "value": "Bourdonnières",
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-13T01:47:00+01:00",
-            "ExpectedArrivalTime": "2026-12-13T01:47:01+01:00",
+            "AimedArrivalTime": "2026-12-13T03:48:00+01:00",
+            "ExpectedArrivalTime": "2026-12-13T03:48:25+01:00",
             "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-13T01:47:00+01:00",
-            "ExpectedDepartureTime": "2026-12-13T01:47:01+01:00",
+            "AimedDepartureTime": "2026-12-13T03:48:00+01:00",
+            "ExpectedDepartureTime": "2026-12-13T03:48:25+01:00",
             "StopPointRef": {
-              "value": "BENA1"
+              "value": "RPBL4"
             },
-            "Order": 10,
+            "Order": 5,
             "StopPointName": [
               {
-                "value": "Beaulieu",
+                "value": "République",
                 "lang": "fr"
               }
             ]
           }
         },
-        "RecordedAtTime": "2026-12-13T00:08:15.472401274+01:00",
-        "ItemIdentifier": "4-BENA1-A-2026-12-13T01:47+01:00[Europe/Paris]"
-      }
-    ],
-    "RPBL4": [
+        "RecordedAtTime": "2026-12-13T01:48:47.199078701+01:00",
+        "ItemIdentifier": "NS-RPBL4-A-2026-12-13T03:48+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "RPBL4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "NN"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49958759-CR_26_27-HD27ORA6-Samedi-04"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Porte de la Chapelle - Hangar à Bananes",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "PCPE3"
+          },
+          "DestinationName": [
+            {
+              "value": "Porte de La Chapelle",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Porte de la Chapelle",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": false,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Porte de La Chapelle",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-13T03:48:00+01:00",
+            "ExpectedArrivalTime": "2026-12-13T03:48:25+01:00",
+            "ArrivalStatus": "delayed",
+            "AimedDepartureTime": "2026-12-13T03:48:00+01:00",
+            "ExpectedDepartureTime": "2026-12-13T03:48:25+01:00",
+            "StopPointRef": {
+              "value": "RPBL4"
+            },
+            "Order": 5,
+            "StopPointName": [
+              {
+                "value": "République",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-13T01:48:47.199042927+01:00",
+        "ItemIdentifier": "NN-RPBL4-A-2026-12-13T03:48+01:00[Europe/Paris]"
+      },
       {
         "MonitoringRef": {
           "value": "RPBL4"
@@ -1697,6 +1701,78 @@
         },
         "RecordedAtTime": "2026-12-13T00:48:15.762114176+01:00",
         "ItemIdentifier": "NO-RPBL4-A-2026-12-13T02:48+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "RPBL4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "NO"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "50548027-CR_26_27-BS27OR16-Samedi-00"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Beauséjour - Hangar à Bananes",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "BSE11"
+          },
+          "DestinationName": [
+            {
+              "value": "Beauséjour",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Beauséjour",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": false,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Beauséjour",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-13T03:48:00+01:00",
+            "ExpectedArrivalTime": "2026-12-13T03:47:59+01:00",
+            "ArrivalStatus": "early",
+            "AimedDepartureTime": "2026-12-13T03:48:00+01:00",
+            "ExpectedDepartureTime": "2026-12-13T03:47:59+01:00",
+            "StopPointRef": {
+              "value": "RPBL4"
+            },
+            "Order": 5,
+            "StopPointName": [
+              {
+                "value": "République",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-13T01:48:17.20242378+01:00",
+        "ItemIdentifier": "NO-RPBL4-A-2026-12-13T03:48+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
