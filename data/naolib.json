@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T04:40:41.736Z",
+  "fetchedAt": "2026-12-17T04:45:41.922Z",
   "stops": {
     "MGIN1": [],
     "MGIN2": [],
@@ -122,6 +122,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Foch - Cathédrale",
@@ -129,10 +130,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T05:44:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T05:46:06+01:00",
+            "ExpectedArrivalTime": "2026-12-17T05:46:10+01:00",
             "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-17T05:44:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T05:46:06+01:00",
+            "ExpectedDepartureTime": "2026-12-17T05:46:10+01:00",
             "StopPointRef": {
               "value": "IDNA1"
             },
@@ -145,7 +149,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T05:38:10.446664458+01:00",
+        "RecordedAtTime": "2026-12-17T05:45:40.492389866+01:00",
         "ItemIdentifier": "4-IDNA1-A-2026-12-17T05:44+01:00[Europe/Paris]"
       },
       {
@@ -876,6 +880,366 @@
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
+            "value": "E8"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49769823-CR_26_27-BA27BE21-Lu-Ma-Je-26"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "La Cochère - Greneraie",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "CHER3"
+          },
+          "DestinationName": [
+            {
+              "value": "La Cochère",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "La Cochère",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": false,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "La Cochère",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T07:31:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T07:31:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-17T07:31:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T07:31:00+01:00",
+            "StopPointRef": {
+              "value": "GNRA4"
+            },
+            "Order": 1,
+            "StopPointName": [
+              {
+                "value": "Greneraie",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T05:31:10.404205734+01:00",
+        "ItemIdentifier": "E8-GNRA4-A-2026-12-17T07:31+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "GNRA4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "36"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "53341378-CR_26_27-HT27BE21-Lu-Ma-Je-06"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Greneraie - Croix Jeannette",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "XJAN1"
+          },
+          "DestinationName": [
+            {
+              "value": "Croix Jeannette",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Croix Jeannette",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Croix Jeannette",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T06:30:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T06:30:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-17T06:30:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T06:30:00+01:00",
+            "StopPointRef": {
+              "value": "GNRA4"
+            },
+            "Order": 1,
+            "StopPointName": [
+              {
+                "value": "Greneraie",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T05:31:41.407750931+01:00",
+        "ItemIdentifier": "36-GNRA4-R-2026-12-17T06:30+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "GNRA4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "38"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49908355-CR_26_27-HT27BE21-Lu-Ma-Je-06"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Greneraie - Aéroport",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "NATL2"
+          },
+          "DestinationName": [
+            {
+              "value": "Aéroport",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Aéroport",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": false,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Aéroport",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T06:55:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T06:55:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-17T06:55:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T06:55:00+01:00",
+            "StopPointRef": {
+              "value": "GNRA4"
+            },
+            "Order": 1,
+            "StopPointName": [
+              {
+                "value": "Greneraie",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T05:37:40.446464101+01:00",
+        "ItemIdentifier": "38-GNRA4-R-2026-12-17T06:55+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "GNRA4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "36"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "53341390-CR_26_27-HT27BE21-Lu-Ma-Je-06"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Greneraie - Croix Jeannette",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "XJAN1"
+          },
+          "DestinationName": [
+            {
+              "value": "Croix Jeannette",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Croix Jeannette",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": false,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Croix Jeannette",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T06:46:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T06:46:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-17T06:46:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T06:46:00+01:00",
+            "StopPointRef": {
+              "value": "GNRA4"
+            },
+            "Order": 1,
+            "StopPointName": [
+              {
+                "value": "Greneraie",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T04:46:17.11194274+01:00",
+        "ItemIdentifier": "36-GNRA4-R-2026-12-17T06:46+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "GNRA4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "38"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49908418-CR_26_27-HT27BE21-Lu-Ma-Je-06"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Greneraie - Aéroport",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "NATL2"
+          },
+          "DestinationName": [
+            {
+              "value": "Aéroport",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Aéroport",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": false,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Aéroport",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T06:24:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T06:24:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-17T06:24:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T06:24:00+01:00",
+            "StopPointRef": {
+              "value": "GNRA4"
+            },
+            "Order": 1,
+            "StopPointName": [
+              {
+                "value": "Greneraie",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T04:24:20.960247+01:00",
+        "ItemIdentifier": "38-GNRA4-R-2026-12-17T06:24+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "GNRA4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
             "value": "38"
           },
           "FramedVehicleJourneyRef": {
@@ -1092,78 +1456,6 @@
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
-            "value": "E8"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "49769823-CR_26_27-BA27BE21-Lu-Ma-Je-26"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "La Cochère - Greneraie",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "CHER3"
-          },
-          "DestinationName": [
-            {
-              "value": "La Cochère",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "La Cochère",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": false,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "La Cochère",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T07:31:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T07:31:00+01:00",
-            "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-12-17T07:31:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T07:31:00+01:00",
-            "StopPointRef": {
-              "value": "GNRA4"
-            },
-            "Order": 1,
-            "StopPointName": [
-              {
-                "value": "Greneraie",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T05:31:10.404205734+01:00",
-        "ItemIdentifier": "E8-GNRA4-A-2026-12-17T07:31+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "GNRA4"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
             "value": "38"
           },
           "FramedVehicleJourneyRef": {
@@ -1236,112 +1528,40 @@
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
-            "value": "36"
+            "value": "E8"
           },
           "FramedVehicleJourneyRef": {
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "53341378-CR_26_27-HT27BE21-Lu-Ma-Je-06"
+            "DatedVehicleJourneyRef": "49769822-CR_26_27-BA27BE21-Lu-Ma-Je-26"
           },
           "VehicleMode": [
             "bus"
           ],
           "PublishedLineName": [
             {
-              "value": "Greneraie - Croix Jeannette",
+              "value": "La Cochère - Greneraie",
               "lang": "fr"
             }
           ],
           "DirectionName": [
             {
-              "value": "R"
+              "value": "A"
             }
           ],
           "DestinationRef": {
-            "value": "XJAN1"
+            "value": "CHER3"
           },
           "DestinationName": [
             {
-              "value": "Croix Jeannette",
+              "value": "La Cochère",
               "lang": "fr"
             }
           ],
           "VehicleJourneyName": [
             {
-              "value": "Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Croix Jeannette",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T06:30:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T06:30:00+01:00",
-            "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-12-17T06:30:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T06:30:00+01:00",
-            "StopPointRef": {
-              "value": "GNRA4"
-            },
-            "Order": 1,
-            "StopPointName": [
-              {
-                "value": "Greneraie",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T05:31:41.407750931+01:00",
-        "ItemIdentifier": "36-GNRA4-R-2026-12-17T06:30+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "GNRA4"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "38"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "49908355-CR_26_27-HT27BE21-Lu-Ma-Je-06"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Greneraie - Aéroport",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "NATL2"
-          },
-          "DestinationName": [
-            {
-              "value": "Aéroport",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Aéroport",
+              "value": "La Cochère",
               "lang": "fr"
             }
           ],
@@ -1350,15 +1570,15 @@
           "MonitoredCall": {
             "DestinationDisplay": [
               {
-                "value": "Aéroport",
+                "value": "La Cochère",
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-17T06:55:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T06:55:00+01:00",
+            "AimedArrivalTime": "2026-12-17T07:41:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T07:41:00+01:00",
             "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-12-17T06:55:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T06:55:00+01:00",
+            "AimedDepartureTime": "2026-12-17T07:41:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T07:41:00+01:00",
             "StopPointRef": {
               "value": "GNRA4"
             },
@@ -1371,8 +1591,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T05:37:40.446464101+01:00",
-        "ItemIdentifier": "38-GNRA4-R-2026-12-17T06:55+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-12-17T05:41:10.474309426+01:00",
+        "ItemIdentifier": "E8-GNRA4-A-2026-12-17T07:41+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -1445,150 +1665,6 @@
         },
         "RecordedAtTime": "2026-12-17T05:24:10.363096727+01:00",
         "ItemIdentifier": "36-GNRA4-R-2026-12-17T06:05+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "GNRA4"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "36"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "53341390-CR_26_27-HT27BE21-Lu-Ma-Je-06"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Greneraie - Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "XJAN1"
-          },
-          "DestinationName": [
-            {
-              "value": "Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": false,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Croix Jeannette",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T06:46:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T06:46:00+01:00",
-            "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-12-17T06:46:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T06:46:00+01:00",
-            "StopPointRef": {
-              "value": "GNRA4"
-            },
-            "Order": 1,
-            "StopPointName": [
-              {
-                "value": "Greneraie",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T04:46:17.11194274+01:00",
-        "ItemIdentifier": "36-GNRA4-R-2026-12-17T06:46+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "GNRA4"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "38"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "49908418-CR_26_27-HT27BE21-Lu-Ma-Je-06"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Greneraie - Aéroport",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "NATL2"
-          },
-          "DestinationName": [
-            {
-              "value": "Aéroport",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Aéroport",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": false,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Aéroport",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T06:24:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T06:24:00+01:00",
-            "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-12-17T06:24:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T06:24:00+01:00",
-            "StopPointRef": {
-              "value": "GNRA4"
-            },
-            "Order": 1,
-            "StopPointName": [
-              {
-                "value": "Greneraie",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T04:24:20.960247+01:00",
-        "ItemIdentifier": "38-GNRA4-R-2026-12-17T06:24+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -1892,7 +1968,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "49762350-CR_26_27-HT27BE21-Lu-Ma-Je-06-1101000"
+            "DatedVehicleJourneyRef": "49762354-CR_26_27-HT27BE21-Lu-Ma-Je-06-1101000"
           },
           "VehicleMode": [
             "bus"
@@ -1932,11 +2008,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-17T05:43:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T05:45:06+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-17T05:43:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T05:45:06+01:00",
+            "AimedArrivalTime": "2026-12-17T06:28:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T06:28:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-17T06:28:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T06:28:00+01:00",
             "StopPointRef": {
               "value": "BENA1"
             },
@@ -1949,8 +2025,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T05:38:10.454224205+01:00",
-        "ItemIdentifier": "4-BENA1-A-2026-12-17T05:43+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-12-17T05:44:41.49449663+01:00",
+        "ItemIdentifier": "4-BENA1-A-2026-12-17T06:28+01:00[Europe/Paris]"
       }
     ],
     "RPBL4": [
@@ -2941,7 +3017,7 @@
             }
           ],
           "FirstOrLastJourney": "unspecified",
-          "Monitored": false,
+          "Monitored": true,
           "MonitoredCall": {
             "DestinationDisplay": [
               {
@@ -2966,7 +3042,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T04:33:47.023416989+01:00",
+        "RecordedAtTime": "2026-12-17T05:43:40.48336664+01:00",
         "ItemIdentifier": "30-LHOU1-R-2026-12-17T06:34+01:00[Europe/Paris]"
       },
       {
@@ -3013,7 +3089,7 @@
             }
           ],
           "FirstOrLastJourney": "unspecified",
-          "Monitored": false,
+          "Monitored": true,
           "MonitoredCall": {
             "DestinationDisplay": [
               {
@@ -3038,7 +3114,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T04:12:50.881810659+01:00",
+        "RecordedAtTime": "2026-12-17T05:42:40.476175227+01:00",
         "ItemIdentifier": "30-LHOU1-R-2026-12-17T06:13+01:00[Europe/Paris]"
       },
       {
@@ -3159,7 +3235,7 @@
             }
           ],
           "FirstOrLastJourney": "unspecified",
-          "Monitored": false,
+          "Monitored": true,
           "MonitoredCall": {
             "DestinationDisplay": [
               {
@@ -3184,7 +3260,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T04:01:19.809414949+01:00",
+        "RecordedAtTime": "2026-12-17T05:44:11.48824851+01:00",
         "ItemIdentifier": "30-DIDE5-A-2026-12-17T06:01+01:00[Europe/Paris]"
       },
       {
@@ -3303,7 +3379,7 @@
             }
           ],
           "FirstOrLastJourney": "unspecified",
-          "Monitored": false,
+          "Monitored": true,
           "MonitoredCall": {
             "DestinationDisplay": [
               {
@@ -3328,7 +3404,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T05:07:17.24576364+01:00",
+        "RecordedAtTime": "2026-12-17T05:44:11.488255736+01:00",
         "ItemIdentifier": "30-DIDE5-A-2026-12-17T07:07+01:00[Europe/Paris]"
       },
       {
@@ -3447,7 +3523,7 @@
             }
           ],
           "FirstOrLastJourney": "unspecified",
-          "Monitored": false,
+          "Monitored": true,
           "MonitoredCall": {
             "DestinationDisplay": [
               {
@@ -3472,7 +3548,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T04:45:17.107227424+01:00",
+        "RecordedAtTime": "2026-12-17T05:42:40.476926221+01:00",
         "ItemIdentifier": "30-DIDE5-A-2026-12-17T06:45+01:00[Europe/Paris]"
       },
       {
