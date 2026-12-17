@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T08:40:52.492Z",
+  "fetchedAt": "2026-12-17T08:45:46.196Z",
   "stops": {
     "MGIN1": [
       {
@@ -48,6 +48,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Marcel Paul",
@@ -57,6 +58,9 @@
             "AimedArrivalTime": "2026-12-17T09:41:00+01:00",
             "ExpectedArrivalTime": "2026-12-17T09:46:00+01:00",
             "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-17T09:41:00+01:00",
             "ExpectedDepartureTime": "2026-12-17T09:46:00+01:00",
             "StopPointRef": {
@@ -71,7 +75,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:39:05.14748071+01:00",
+        "RecordedAtTime": "2026-12-17T09:45:45.19049089+01:00",
         "ItemIdentifier": "3-MGIN1-A-2026-12-17T09:41+01:00[Europe/Paris]"
       },
       {
@@ -120,6 +124,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Orvault Grand Val",
@@ -127,10 +132,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:45:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:45:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-17T09:45:47+01:00",
+            "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-17T09:45:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:45:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T09:45:47+01:00",
             "StopPointRef": {
               "value": "MGIN1"
             },
@@ -143,7 +151,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:27:05.070596646+01:00",
+        "RecordedAtTime": "2026-12-17T09:45:26.188912623+01:00",
         "ItemIdentifier": "2-MGIN1-A-2026-12-17T09:45+01:00[Europe/Paris]"
       },
       {
@@ -217,6 +225,78 @@
         },
         "RecordedAtTime": "2026-12-17T09:35:15.121306905+01:00",
         "ItemIdentifier": "2-MGIN1-A-2026-12-17T09:56+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "MGIN1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "2"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49949144-CR_26_27-HW27BE11-Lu-Ma-Je-00-1101000"
+          },
+          "VehicleMode": [
+            "tram"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Orvault Grand Val - Gare de Pont Rousseau",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "OGVA1"
+          },
+          "DestinationName": [
+            {
+              "value": "Orvault Grand Val",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Orvault Grand Val",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Orvault Grand Val",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T10:02:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T10:02:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-17T10:02:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T10:02:00+01:00",
+            "StopPointRef": {
+              "value": "MGIN1"
+            },
+            "Order": 12,
+            "StopPointName": [
+              {
+                "value": "Mangin",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T09:41:45.169258624+01:00",
+        "ItemIdentifier": "2-MGIN1-A-2026-12-17T10:02+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -361,161 +441,9 @@
         },
         "RecordedAtTime": "2026-12-17T09:34:05.115584325+01:00",
         "ItemIdentifier": "3-MGIN1-A-2026-12-17T09:51+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "MGIN1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "2"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "49949140-CR_26_27-HW27BE11-Lu-Ma-Je-00-1101000"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Orvault Grand Val - Gare de Pont Rousseau",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "OGVA1"
-          },
-          "DestinationName": [
-            {
-              "value": "Orvault Grand Val",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Orvault Grand Val",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "VehicleAtStop": true,
-            "DestinationDisplay": [
-              {
-                "value": "Orvault Grand Val",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T09:40:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:41:01+01:00",
-            "ArrivalStatus": "delayed",
-            "ArrivalProximityText": {
-              "value": "Départ proche"
-            },
-            "AimedDepartureTime": "2026-12-17T09:40:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:41:01+01:00",
-            "StopPointRef": {
-              "value": "MGIN1"
-            },
-            "Order": 12,
-            "StopPointName": [
-              {
-                "value": "Mangin",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T09:40:45.158244755+01:00",
-        "ItemIdentifier": "2-MGIN1-A-2026-12-17T09:40+01:00[Europe/Paris]"
       }
     ],
     "MGIN2": [
-      {
-        "MonitoringRef": {
-          "value": "MGIN2"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "2"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "49949337-CR_26_27-HW27BE11-Lu-Ma-Je-00-1101000"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Orvault Grand Val - Gare de Pont Rousseau",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "DIDE2"
-          },
-          "DestinationName": [
-            {
-              "value": "Espace Diderot",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Gare de Pont Rousseau",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "VehicleAtStop": true,
-            "DestinationDisplay": [
-              {
-                "value": "Espace Diderot",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T09:41:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:41:30+01:00",
-            "ArrivalStatus": "delayed",
-            "ArrivalProximityText": {
-              "value": "Départ proche"
-            },
-            "AimedDepartureTime": "2026-12-17T09:41:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:41:30+01:00",
-            "StopPointRef": {
-              "value": "MGIN2"
-            },
-            "Order": 23,
-            "StopPointName": [
-              {
-                "value": "Mangin",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T09:40:45.156567982+01:00",
-        "ItemIdentifier": "2-MGIN2-R-2026-12-17T09:41+01:00[Europe/Paris]"
-      },
       {
         "MonitoringRef": {
           "value": "MGIN2"
@@ -569,10 +497,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:52:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:56:59+01:00",
+            "ExpectedArrivalTime": "2026-12-17T09:58:00+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-17T09:52:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:56:59+01:00",
+            "ExpectedDepartureTime": "2026-12-17T09:58:00+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -585,8 +513,80 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:37:05.136583857+01:00",
+        "RecordedAtTime": "2026-12-17T09:43:15.176526538+01:00",
         "ItemIdentifier": "3-MGIN2-R-2026-12-17T09:52+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "MGIN2"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "2"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49949341-CR_26_27-HW27BE11-Lu-Ma-Je-00-1101000"
+          },
+          "VehicleMode": [
+            "tram"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Orvault Grand Val - Gare de Pont Rousseau",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "GPRO1"
+          },
+          "DestinationName": [
+            {
+              "value": "Gare de Pont Rousseau",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Gare de Pont Rousseau",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Gare de Pont Rousseau",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T09:57:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T10:05:40+01:00",
+            "ArrivalStatus": "delayed",
+            "AimedDepartureTime": "2026-12-17T09:57:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T10:05:40+01:00",
+            "StopPointRef": {
+              "value": "MGIN2"
+            },
+            "Order": 23,
+            "StopPointName": [
+              {
+                "value": "Mangin",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T09:45:06.184774238+01:00",
+        "ItemIdentifier": "2-MGIN2-R-2026-12-17T09:57+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -713,82 +713,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:49:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:49:56+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-17T09:49:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:49:56+01:00",
-            "StopPointRef": {
-              "value": "MGIN2"
-            },
-            "Order": 23,
-            "StopPointName": [
-              {
-                "value": "Mangin",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T09:39:05.14358852+01:00",
-        "ItemIdentifier": "2-MGIN2-R-2026-12-17T09:49+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "MGIN2"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "2"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "49949338-CR_26_27-HW27BE11-Lu-Ma-Je-00-1101000"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Orvault Grand Val - Gare de Pont Rousseau",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "GPRO1"
-          },
-          "DestinationName": [
-            {
-              "value": "Gare de Pont Rousseau",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Gare de Pont Rousseau",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Gare de Pont Rousseau",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T09:45:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:44:01+01:00",
+            "ExpectedArrivalTime": "2026-12-17T09:48:52+01:00",
             "ArrivalStatus": "early",
-            "AimedDepartureTime": "2026-12-17T09:45:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:44:01+01:00",
+            "AimedDepartureTime": "2026-12-17T09:49:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T09:48:52+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -801,8 +729,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:39:25.146597343+01:00",
-        "ItemIdentifier": "2-MGIN2-R-2026-12-17T09:45+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-12-17T09:44:36.18114394+01:00",
+        "ItemIdentifier": "2-MGIN2-R-2026-12-17T09:49+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -857,10 +785,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:53:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T10:02:46+01:00",
+            "ExpectedArrivalTime": "2026-12-17T10:04:06+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-17T09:53:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T10:02:46+01:00",
+            "ExpectedDepartureTime": "2026-12-17T10:04:06+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -873,7 +801,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:37:05.133783683+01:00",
+        "RecordedAtTime": "2026-12-17T09:42:15.167491885+01:00",
         "ItemIdentifier": "2-MGIN2-R-2026-12-17T09:53+01:00[Europe/Paris]"
       },
       {
@@ -1100,6 +1028,78 @@
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
+            "value": "5"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49763526-CR_26_27-HT27BE21-Lu-Ma-Je-06-1101000"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Hangar à Bananes - Gare Sud",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "HBAN1"
+          },
+          "DestinationName": [
+            {
+              "value": "Hangar à Bananes",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Hangar à Bananes",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Hangar à Bananes",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T10:15:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T10:15:18+01:00",
+            "ArrivalStatus": "delayed",
+            "AimedDepartureTime": "2026-12-17T10:15:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T10:15:18+01:00",
+            "StopPointRef": {
+              "value": "IDNA1"
+            },
+            "Order": 7,
+            "StopPointName": [
+              {
+                "value": "Île de Nantes",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T09:42:34.055206328+01:00",
+        "ItemIdentifier": "5-IDNA1-A-2026-12-17T10:15+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "IDNA1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
             "value": "26"
           },
           "FramedVehicleJourneyRef": {
@@ -1307,7 +1307,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:32:32.988726734+01:00",
+        "RecordedAtTime": "2026-12-17T09:41:34.044033529+01:00",
         "ItemIdentifier": "4-IDNA1-A-2026-12-17T09:58+01:00[Europe/Paris]"
       },
       {
@@ -1507,10 +1507,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:51:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:51:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-17T09:52:03+01:00",
+            "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-17T09:51:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:51:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T09:52:03+01:00",
             "StopPointRef": {
               "value": "IDNA1"
             },
@@ -1523,7 +1523,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:35:03.012921908+01:00",
+        "RecordedAtTime": "2026-12-17T09:42:34.055145048+01:00",
         "ItemIdentifier": "4-IDNA1-A-2026-12-17T09:51+01:00[Europe/Paris]"
       },
       {
@@ -1572,6 +1572,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Jonelière",
@@ -1579,10 +1580,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:47:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:47:18+01:00",
-            "ArrivalStatus": "delayed",
+            "ExpectedArrivalTime": "2026-12-17T09:45:47+01:00",
+            "ArrivalStatus": "early",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-17T09:47:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:47:18+01:00",
+            "ExpectedDepartureTime": "2026-12-17T09:45:47+01:00",
             "StopPointRef": {
               "value": "IDNA1"
             },
@@ -1595,7 +1599,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T08:35:01.636265613+01:00",
+        "RecordedAtTime": "2026-12-17T09:45:35.080127102+01:00",
         "ItemIdentifier": "26-IDNA1-A-2026-12-17T09:47+01:00[Europe/Paris]"
       },
       {
@@ -1669,78 +1673,6 @@
         },
         "RecordedAtTime": "2026-12-17T09:38:33.029329269+01:00",
         "ItemIdentifier": "4-IDNA1-A-2026-12-17T09:45+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "IDNA1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "5"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "49763521-CR_26_27-HT27BE21-Lu-Ma-Je-06-1101000"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Hangar à Bananes - Gare Sud",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "HBAN1"
-          },
-          "DestinationName": [
-            {
-              "value": "Hangar à Bananes",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Hangar à Bananes",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Hangar à Bananes",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T09:43:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:43:18+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-17T09:43:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:43:18+01:00",
-            "StopPointRef": {
-              "value": "IDNA1"
-            },
-            "Order": 7,
-            "StopPointName": [
-              {
-                "value": "Île de Nantes",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T09:14:32.872996293+01:00",
-        "ItemIdentifier": "5-IDNA1-A-2026-12-17T09:43+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -2463,7 +2395,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:31:33.991089515+01:00",
+        "RecordedAtTime": "2026-12-17T09:41:34.052106199+01:00",
         "ItemIdentifier": "4-BENA1-A-2026-12-17T09:57+01:00[Europe/Paris]"
       },
       {
@@ -2591,10 +2523,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:50:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:50:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-17T09:51:03+01:00",
+            "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-17T09:50:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:50:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T09:51:03+01:00",
             "StopPointRef": {
               "value": "BENA1"
             },
@@ -2607,7 +2539,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:35:03.024006937+01:00",
+        "RecordedAtTime": "2026-12-17T09:42:34.062848012+01:00",
         "ItemIdentifier": "4-BENA1-A-2026-12-17T09:50+01:00[Europe/Paris]"
       },
       {
@@ -2684,6 +2616,78 @@
       }
     ],
     "RPBL4": [
+      {
+        "MonitoringRef": {
+          "value": "RPBL4"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "5"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "49763595-CR_26_27-HT27BE21-Lu-Ma-Je-06-1101000"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Hangar à Bananes - Gare Sud",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "GSSU4"
+          },
+          "DestinationName": [
+            {
+              "value": "Gare Sud",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Gare Sud",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Gare Sud",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T10:16:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T10:16:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-17T10:16:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T10:16:00+01:00",
+            "StopPointRef": {
+              "value": "RPBL4"
+            },
+            "Order": 6,
+            "StopPointName": [
+              {
+                "value": "République",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T09:44:34.081783509+01:00",
+        "ItemIdentifier": "5-RPBL4-R-2026-12-17T10:16+01:00[Europe/Paris]"
+      },
       {
         "MonitoringRef": {
           "value": "RPBL4"
@@ -2840,78 +2844,6 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "49763591-CR_26_27-HT27BE21-Lu-Ma-Je-06-1101000"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Hangar à Bananes - Gare Sud",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "GSSU4"
-          },
-          "DestinationName": [
-            {
-              "value": "Gare Sud",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Gare Sud",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Gare Sud",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T09:44:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:44:00+01:00",
-            "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-12-17T09:44:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:44:00+01:00",
-            "StopPointRef": {
-              "value": "RPBL4"
-            },
-            "Order": 6,
-            "StopPointName": [
-              {
-                "value": "République",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T09:11:32.891852633+01:00",
-        "ItemIdentifier": "5-RPBL4-R-2026-12-17T09:44+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "RPBL4"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "5"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
             "DatedVehicleJourneyRef": "49763592-CR_26_27-HT27BE21-Lu-Ma-Je-06-1101000"
           },
           "VehicleMode": [
@@ -2986,6 +2918,78 @@
             "DataFrameRef": {
               "value": "any"
             },
+            "DatedVehicleJourneyRef": "54039686-CR_26_27-HT27BE21-Lu-Ma-Je-06"
+          },
+          "VehicleMode": [
+            "bus"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Jonelière - Hôtel de Région",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "HREG2"
+          },
+          "DestinationName": [
+            {
+              "value": "Hôtel de Région",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Hôtel de Région",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Hôtel de Région",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-17T10:53:00+01:00",
+            "ExpectedArrivalTime": "2026-12-17T10:53:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-17T10:53:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T10:53:00+01:00",
+            "StopPointRef": {
+              "value": "RPBL1"
+            },
+            "Order": 28,
+            "StopPointName": [
+              {
+                "value": "République",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-17T09:41:34.043591752+01:00",
+        "ItemIdentifier": "26-RPBL1-R-2026-12-17T10:53+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "RPBL1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "26"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
             "DatedVehicleJourneyRef": "54039681-CR_26_27-HT27BE21-Lu-Ma-Je-06"
           },
           "VehicleMode": [
@@ -3027,10 +3031,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T10:13:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T10:13:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-17T10:14:05+01:00",
+            "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-17T10:13:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T10:13:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T10:14:05+01:00",
             "StopPointRef": {
               "value": "RPBL1"
             },
@@ -3043,7 +3047,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:02:02.800833756+01:00",
+        "RecordedAtTime": "2026-12-17T09:43:05.659103132+01:00",
         "ItemIdentifier": "26-RPBL1-R-2026-12-17T10:13+01:00[Europe/Paris]"
       },
       {
@@ -3189,78 +3193,6 @@
         },
         "RecordedAtTime": "2026-12-17T09:38:33.02878005+01:00",
         "ItemIdentifier": "26-RPBL1-R-2026-12-17T09:53+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "RPBL1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "26"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "54039683-CR_26_27-HT27BE21-Lu-Ma-Je-06"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Jonelière - Hôtel de Région",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "HREG2"
-          },
-          "DestinationName": [
-            {
-              "value": "Hôtel de Région",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Hôtel de Région",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Hôtel de Région",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T09:33:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:41:52+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-17T09:33:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:41:52+01:00",
-            "StopPointRef": {
-              "value": "RPBL1"
-            },
-            "Order": 28,
-            "StopPointName": [
-              {
-                "value": "République",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T09:40:04.047656753+01:00",
-        "ItemIdentifier": "26-RPBL1-R-2026-12-17T09:33+01:00[Europe/Paris]"
       }
     ],
     "GALH2": [
@@ -3566,78 +3498,6 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "50148521-CR_26_27-HW27BE11-Lu-Ma-Je-00-1101000"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Marcel Paul - Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "MPAU2"
-          },
-          "DestinationName": [
-            {
-              "value": "Marcel Paul",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Marcel Paul",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Marcel Paul",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-17T09:42:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:42:18+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-17T09:42:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:42:18+01:00",
-            "StopPointRef": {
-              "value": "DIDE1"
-            },
-            "Order": 5,
-            "StopPointName": [
-              {
-                "value": "Espace Diderot",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-17T09:40:35.156862265+01:00",
-        "ItemIdentifier": "3-DIDE1-A-2026-12-17T09:42+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "DIDE1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "3"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
             "DatedVehicleJourneyRef": "50148528-CR_26_27-HW27BE11-Lu-Ma-Je-00-1101000"
           },
           "VehicleMode": [
@@ -3695,7 +3555,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:40:35.156870406+01:00",
+        "RecordedAtTime": "2026-12-17T09:45:45.193277321+01:00",
         "ItemIdentifier": "3-DIDE1-A-2026-12-17T10:05+01:00[Europe/Paris]"
       }
     ],
@@ -3825,10 +3685,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:53:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:52:39+01:00",
-            "ArrivalStatus": "early",
+            "ExpectedArrivalTime": "2026-12-17T09:53:45+01:00",
+            "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-17T09:53:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:52:39+01:00",
+            "ExpectedDepartureTime": "2026-12-17T09:53:45+01:00",
             "StopPointRef": {
               "value": "LHOU1"
             },
@@ -3841,7 +3701,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T08:58:01.777889051+01:00",
+        "RecordedAtTime": "2026-12-17T09:45:04.078408252+01:00",
         "ItemIdentifier": "30-LHOU1-R-2026-12-17T09:53+01:00[Europe/Paris]"
       },
       {
@@ -3969,10 +3829,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T10:13:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T10:13:55+01:00",
+            "ExpectedArrivalTime": "2026-12-17T10:14:17+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-17T10:13:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T10:13:55+01:00",
+            "ExpectedDepartureTime": "2026-12-17T10:14:17+01:00",
             "StopPointRef": {
               "value": "LHOU1"
             },
@@ -3985,7 +3845,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:35:33.011299223+01:00",
+        "RecordedAtTime": "2026-12-17T09:45:04.078415414+01:00",
         "ItemIdentifier": "30-LHOU1-R-2026-12-17T10:13+01:00[Europe/Paris]"
       }
     ],
@@ -4115,10 +3975,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:41:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:48:14+01:00",
+            "ExpectedArrivalTime": "2026-12-17T09:48:36+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-17T09:41:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:48:14+01:00",
+            "ExpectedDepartureTime": "2026-12-17T09:48:36+01:00",
             "StopPointRef": {
               "value": "DIDE5"
             },
@@ -4131,7 +3991,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:35:33.012013742+01:00",
+        "RecordedAtTime": "2026-12-17T09:45:04.079140603+01:00",
         "ItemIdentifier": "30-DIDE5-A-2026-12-17T09:41+01:00[Europe/Paris]"
       },
       {
@@ -4333,10 +4193,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-17T09:52:00+01:00",
-            "ExpectedArrivalTime": "2026-12-17T09:52:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-17T09:52:02+01:00",
+            "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-17T09:52:00+01:00",
-            "ExpectedDepartureTime": "2026-12-17T09:52:00+01:00",
+            "ExpectedDepartureTime": "2026-12-17T09:52:02+01:00",
             "StopPointRef": {
               "value": "TROC1"
             },
@@ -4349,7 +4209,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-17T09:40:45.158891061+01:00",
+        "RecordedAtTime": "2026-12-17T09:45:15.185105479+01:00",
         "ItemIdentifier": "3-TROC1-A-2026-12-17T09:52+01:00[Europe/Paris]"
       }
     ]
