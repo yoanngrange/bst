@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T20:10:41.902Z",
+  "fetchedAt": "2026-12-25T20:15:51.233Z",
   "stops": {
     "MGIN1": [
       {
@@ -120,6 +120,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Orvault Grand Val",
@@ -127,10 +128,13 @@
               }
             ],
             "AimedArrivalTime": "2026-12-25T21:14:00+01:00",
-            "ExpectedArrivalTime": "2026-12-25T21:14:00+01:00",
-            "ArrivalStatus": "onTime",
+            "ExpectedArrivalTime": "2026-12-25T21:16:11+01:00",
+            "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2026-12-25T21:14:00+01:00",
-            "ExpectedDepartureTime": "2026-12-25T21:14:00+01:00",
+            "ExpectedDepartureTime": "2026-12-25T21:16:11+01:00",
             "StopPointRef": {
               "value": "MGIN1"
             },
@@ -143,7 +147,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-25T20:16:53.826788493+01:00",
+        "RecordedAtTime": "2026-12-25T21:15:46.196705897+01:00",
         "ItemIdentifier": "2-MGIN1-A-2026-12-25T21:14+01:00[Europe/Paris]"
       },
       {
@@ -287,7 +291,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-25T21:10:33.93456634+01:00",
+        "RecordedAtTime": "2026-12-25T21:15:43.966836384+01:00",
         "ItemIdentifier": "3-MGIN1-A-2026-12-25T22:07+01:00[Europe/Paris]"
       }
     ],
@@ -417,10 +421,10 @@
               }
             ],
             "AimedArrivalTime": "2026-12-25T21:20:00+01:00",
-            "ExpectedArrivalTime": "2026-12-25T21:21:09+01:00",
+            "ExpectedArrivalTime": "2026-12-25T21:20:05+01:00",
             "ArrivalStatus": "delayed",
             "AimedDepartureTime": "2026-12-25T21:20:00+01:00",
-            "ExpectedDepartureTime": "2026-12-25T21:21:09+01:00",
+            "ExpectedDepartureTime": "2026-12-25T21:20:05+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -433,7 +437,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-25T21:04:15.122916054+01:00",
+        "RecordedAtTime": "2026-12-25T21:15:16.192914174+01:00",
         "ItemIdentifier": "2-MGIN2-R-2026-12-25T21:20+01:00[Europe/Paris]"
       },
       {
@@ -579,78 +583,6 @@
         },
         "RecordedAtTime": "2026-12-25T20:59:13.860759726+01:00",
         "ItemIdentifier": "3-MGIN2-R-2026-12-25T21:42+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "MGIN2"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "3"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "50601739-CR_26_27-HW27BA17-Dimanche-00"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Marcel Paul - Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "NETR2"
-          },
-          "DestinationName": [
-            {
-              "value": "Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Neustrie",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-25T21:12:00+01:00",
-            "ExpectedArrivalTime": "2026-12-25T21:14:09+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-25T21:12:00+01:00",
-            "ExpectedDepartureTime": "2026-12-25T21:14:09+01:00",
-            "StopPointRef": {
-              "value": "MGIN2"
-            },
-            "Order": 22,
-            "StopPointName": [
-              {
-                "value": "Mangin",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-25T20:58:13.853667836+01:00",
-        "ItemIdentifier": "3-MGIN2-R-2026-12-25T21:12+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -867,6 +799,78 @@
         },
         "RecordedAtTime": "2026-12-25T20:43:52.749284855+01:00",
         "ItemIdentifier": "3-MGIN2-R-2026-12-25T20:13+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "MGIN2"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "3"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "50601745-CR_26_27-HW27BA17-Dimanche-00"
+          },
+          "VehicleMode": [
+            "tram"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Marcel Paul - Neustrie",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "NETR2"
+          },
+          "DestinationName": [
+            {
+              "value": "Neustrie",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Neustrie",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Neustrie",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2026-12-25T21:57:00+01:00",
+            "ExpectedArrivalTime": "2026-12-25T21:57:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-25T21:57:00+01:00",
+            "ExpectedDepartureTime": "2026-12-25T21:57:00+01:00",
+            "StopPointRef": {
+              "value": "MGIN2"
+            },
+            "Order": 22,
+            "StopPointName": [
+              {
+                "value": "Mangin",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2026-12-25T21:14:13.956921032+01:00",
+        "ItemIdentifier": "3-MGIN2-R-2026-12-25T21:57+01:00[Europe/Paris]"
       }
     ],
     "IDNA1": [
@@ -2187,7 +2191,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "49432796-CR_26_27-HT27BA27-Dimanche-05"
+            "DatedVehicleJourneyRef": "49432875-CR_26_27-HT27BA27-Dimanche-05"
           },
           "VehicleMode": [
             "bus"
@@ -2221,21 +2225,17 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
-            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Gare Sud",
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-25T21:10:00+01:00",
-            "ExpectedArrivalTime": "2026-12-25T21:11:20+01:00",
-            "ArrivalStatus": "delayed",
-            "ArrivalProximityText": {
-              "value": "Départ proche"
-            },
-            "AimedDepartureTime": "2026-12-25T21:10:00+01:00",
-            "ExpectedDepartureTime": "2026-12-25T21:11:20+01:00",
+            "AimedArrivalTime": "2026-12-25T23:10:00+01:00",
+            "ExpectedArrivalTime": "2026-12-25T23:10:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2026-12-25T23:10:00+01:00",
+            "ExpectedDepartureTime": "2026-12-25T23:10:00+01:00",
             "StopPointRef": {
               "value": "RPBL4"
             },
@@ -2248,8 +2248,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-25T21:10:25.949992008+01:00",
-        "ItemIdentifier": "5-RPBL4-R-2026-12-25T21:10+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-12-25T21:11:55.954683065+01:00",
+        "ItemIdentifier": "5-RPBL4-R-2026-12-25T23:10+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -2541,7 +2541,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-25T21:10:23.932998729+01:00",
+        "RecordedAtTime": "2026-12-25T21:15:43.966054141+01:00",
         "ItemIdentifier": "3-DIDE1-A-2026-12-25T21:59+01:00[Europe/Paris]"
       }
     ],
@@ -2560,7 +2560,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "50601746-CR_26_27-HW27BA17-Dimanche-00"
+            "DatedVehicleJourneyRef": "50601748-CR_26_27-HW27BA17-Dimanche-00"
           },
           "VehicleMode": [
             "tram"
@@ -2577,7 +2577,7 @@
             }
           ],
           "DestinationRef": {
-            "value": "MPAU2"
+            "value": "MPAU1"
           },
           "DestinationName": [
             {
@@ -2600,11 +2600,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2026-12-25T21:43:00+01:00",
-            "ExpectedArrivalTime": "2026-12-25T21:43:00+01:00",
+            "AimedArrivalTime": "2026-12-25T21:58:00+01:00",
+            "ExpectedArrivalTime": "2026-12-25T21:58:00+01:00",
             "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-12-25T21:43:00+01:00",
-            "ExpectedDepartureTime": "2026-12-25T21:43:00+01:00",
+            "AimedDepartureTime": "2026-12-25T21:58:00+01:00",
+            "ExpectedDepartureTime": "2026-12-25T21:58:00+01:00",
             "StopPointRef": {
               "value": "TROC1"
             },
@@ -2617,152 +2617,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2026-12-25T21:10:33.933684007+01:00",
-        "ItemIdentifier": "3-TROC1-A-2026-12-25T21:43+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "TROC1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "3"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "50601742-CR_26_27-HW27BA17-Dimanche-00"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Marcel Paul - Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "MPAU2"
-          },
-          "DestinationName": [
-            {
-              "value": "Marcel Paul",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Marcel Paul",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Marcel Paul",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-25T21:13:00+01:00",
-            "ExpectedArrivalTime": "2026-12-25T21:13:33+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2026-12-25T21:13:00+01:00",
-            "ExpectedDepartureTime": "2026-12-25T21:13:33+01:00",
-            "StopPointRef": {
-              "value": "TROC1"
-            },
-            "Order": 4,
-            "StopPointName": [
-              {
-                "value": "Trocardière",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-25T21:10:33.933667591+01:00",
-        "ItemIdentifier": "3-TROC1-A-2026-12-25T21:13+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "TROC1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "3"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "50601744-CR_26_27-HW27BA17-Dimanche-00"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Marcel Paul - Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "MPAU2"
-          },
-          "DestinationName": [
-            {
-              "value": "Marcel Paul",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Marcel Paul",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Marcel Paul",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2026-12-25T21:28:00+01:00",
-            "ExpectedArrivalTime": "2026-12-25T21:28:00+01:00",
-            "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2026-12-25T21:28:00+01:00",
-            "ExpectedDepartureTime": "2026-12-25T21:28:00+01:00",
-            "StopPointRef": {
-              "value": "TROC1"
-            },
-            "Order": 4,
-            "StopPointName": [
-              {
-                "value": "Trocardière",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2026-12-25T21:10:33.933676079+01:00",
-        "ItemIdentifier": "3-TROC1-A-2026-12-25T21:28+01:00[Europe/Paris]"
+        "RecordedAtTime": "2026-12-25T21:15:43.965897189+01:00",
+        "ItemIdentifier": "3-TROC1-A-2026-12-25T21:58+01:00[Europe/Paris]"
       }
     ]
   }
