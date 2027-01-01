@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T07:30:58.688Z",
+  "fetchedAt": "2027-01-01T07:35:31.173Z",
   "stops": {
     "MGIN1": [
       {
@@ -224,6 +224,78 @@
         },
         "MonitoredVehicleJourney": {
           "LineRef": {
+            "value": "3"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "50601645-CR_26_27-HW27BA17-Dimanche-00"
+          },
+          "VehicleMode": [
+            "tram"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Marcel Paul - Neustrie",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "A"
+            }
+          ],
+          "DestinationRef": {
+            "value": "MPAU2"
+          },
+          "DestinationName": [
+            {
+              "value": "Marcel Paul",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Marcel Paul",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Marcel Paul",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2027-01-01T09:48:00+01:00",
+            "ExpectedArrivalTime": "2027-01-01T09:48:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2027-01-01T09:48:00+01:00",
+            "ExpectedDepartureTime": "2027-01-01T09:48:00+01:00",
+            "StopPointRef": {
+              "value": "MGIN1"
+            },
+            "Order": 11,
+            "StopPointName": [
+              {
+                "value": "Mangin",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2027-01-01T08:34:26.672503944+01:00",
+        "ItemIdentifier": "3-MGIN1-A-2027-01-01T09:48+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "MGIN1"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
             "value": "2"
           },
           "FramedVehicleJourneyRef": {
@@ -289,78 +361,6 @@
         },
         "RecordedAtTime": "2027-01-01T07:59:29.383018145+01:00",
         "ItemIdentifier": "2-MGIN1-A-2027-01-01T09:18+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "MGIN1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "3"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "50601643-CR_26_27-HW27BA17-Dimanche-00"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Marcel Paul - Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "MPAU2"
-          },
-          "DestinationName": [
-            {
-              "value": "Marcel Paul",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Marcel Paul",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Marcel Paul",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2027-01-01T09:28:00+01:00",
-            "ExpectedArrivalTime": "2027-01-01T09:28:00+01:00",
-            "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2027-01-01T09:28:00+01:00",
-            "ExpectedDepartureTime": "2027-01-01T09:28:00+01:00",
-            "StopPointRef": {
-              "value": "MGIN1"
-            },
-            "Order": 11,
-            "StopPointName": [
-              {
-                "value": "Mangin",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2027-01-01T08:20:55.580972684+01:00",
-        "ItemIdentifier": "3-MGIN1-A-2027-01-01T09:28+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -626,6 +626,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Gare de Pont Rousseau",
@@ -633,10 +634,13 @@
               }
             ],
             "AimedArrivalTime": "2027-01-01T08:37:00+01:00",
-            "ExpectedArrivalTime": "2027-01-01T08:38:14+01:00",
-            "ArrivalStatus": "delayed",
+            "ExpectedArrivalTime": "2027-01-01T08:36:24+01:00",
+            "ArrivalStatus": "early",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2027-01-01T08:37:00+01:00",
-            "ExpectedDepartureTime": "2027-01-01T08:38:14+01:00",
+            "ExpectedDepartureTime": "2027-01-01T08:36:24+01:00",
             "StopPointRef": {
               "value": "MGIN2"
             },
@@ -649,7 +653,7 @@
             ]
           }
         },
-        "RecordedAtTime": "2027-01-01T08:23:20.54724091+01:00",
+        "RecordedAtTime": "2027-01-01T08:35:30.632329778+01:00",
         "ItemIdentifier": "2-MGIN2-R-2027-01-01T08:37+01:00[Europe/Paris]"
       },
       {
@@ -723,6 +727,78 @@
         },
         "RecordedAtTime": "2027-01-01T07:56:59.365354905+01:00",
         "ItemIdentifier": "2-MGIN2-R-2027-01-01T09:17+01:00[Europe/Paris]"
+      },
+      {
+        "MonitoringRef": {
+          "value": "MGIN2"
+        },
+        "MonitoredVehicleJourney": {
+          "LineRef": {
+            "value": "3"
+          },
+          "FramedVehicleJourneyRef": {
+            "DataFrameRef": {
+              "value": "any"
+            },
+            "DatedVehicleJourneyRef": "50601640-CR_26_27-HW27BA17-Dimanche-00"
+          },
+          "VehicleMode": [
+            "tram"
+          ],
+          "PublishedLineName": [
+            {
+              "value": "Marcel Paul - Neustrie",
+              "lang": "fr"
+            }
+          ],
+          "DirectionName": [
+            {
+              "value": "R"
+            }
+          ],
+          "DestinationRef": {
+            "value": "NETR2"
+          },
+          "DestinationName": [
+            {
+              "value": "Neustrie",
+              "lang": "fr"
+            }
+          ],
+          "VehicleJourneyName": [
+            {
+              "value": "Neustrie",
+              "lang": "fr"
+            }
+          ],
+          "FirstOrLastJourney": "unspecified",
+          "Monitored": true,
+          "MonitoredCall": {
+            "DestinationDisplay": [
+              {
+                "value": "Neustrie",
+                "lang": "fr"
+              }
+            ],
+            "AimedArrivalTime": "2027-01-01T09:07:00+01:00",
+            "ExpectedArrivalTime": "2027-01-01T09:07:00+01:00",
+            "ArrivalStatus": "onTime",
+            "AimedDepartureTime": "2027-01-01T09:07:00+01:00",
+            "ExpectedDepartureTime": "2027-01-01T09:07:00+01:00",
+            "StopPointRef": {
+              "value": "MGIN2"
+            },
+            "Order": 22,
+            "StopPointName": [
+              {
+                "value": "Mangin",
+                "lang": "fr"
+              }
+            ]
+          }
+        },
+        "RecordedAtTime": "2027-01-01T08:34:26.669700189+01:00",
+        "ItemIdentifier": "3-MGIN2-R-2027-01-01T09:07+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -1011,78 +1087,6 @@
         },
         "RecordedAtTime": "2027-01-01T08:18:00.509496181+01:00",
         "ItemIdentifier": "2-MGIN2-R-2027-01-01T09:37+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "MGIN2"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "3"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "50601638-CR_26_27-HW27BA17-Dimanche-00"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Marcel Paul - Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "NETR2"
-          },
-          "DestinationName": [
-            {
-              "value": "Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Neustrie",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Neustrie",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2027-01-01T08:47:00+01:00",
-            "ExpectedArrivalTime": "2027-01-01T08:50:05+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2027-01-01T08:47:00+01:00",
-            "ExpectedDepartureTime": "2027-01-01T08:50:05+01:00",
-            "StopPointRef": {
-              "value": "MGIN2"
-            },
-            "Order": 22,
-            "StopPointName": [
-              {
-                "value": "Mangin",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2027-01-01T08:27:15.622608048+01:00",
-        "ItemIdentifier": "3-MGIN2-R-2027-01-01T08:47+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -3198,7 +3202,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "50601643-CR_26_27-HW27BA17-Dimanche-00"
+            "DatedVehicleJourneyRef": "50601645-CR_26_27-HW27BA17-Dimanche-00"
           },
           "VehicleMode": [
             "tram"
@@ -3238,11 +3242,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2027-01-01T09:19:00+01:00",
-            "ExpectedArrivalTime": "2027-01-01T09:19:00+01:00",
+            "AimedArrivalTime": "2027-01-01T09:39:00+01:00",
+            "ExpectedArrivalTime": "2027-01-01T09:39:00+01:00",
             "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2027-01-01T09:19:00+01:00",
-            "ExpectedDepartureTime": "2027-01-01T09:19:00+01:00",
+            "AimedDepartureTime": "2027-01-01T09:39:00+01:00",
+            "ExpectedDepartureTime": "2027-01-01T09:39:00+01:00",
             "StopPointRef": {
               "value": "DIDE1"
             },
@@ -3255,8 +3259,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2027-01-01T08:20:55.578110727+01:00",
-        "ItemIdentifier": "3-DIDE1-A-2027-01-01T09:19+01:00[Europe/Paris]"
+        "RecordedAtTime": "2027-01-01T08:34:26.67056295+01:00",
+        "ItemIdentifier": "3-DIDE1-A-2027-01-01T09:39+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
@@ -3780,7 +3784,7 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "50601643-CR_26_27-HW27BA17-Dimanche-00"
+            "DatedVehicleJourneyRef": "50601645-CR_26_27-HW27BA17-Dimanche-00"
           },
           "VehicleMode": [
             "tram"
@@ -3820,11 +3824,11 @@
                 "lang": "fr"
               }
             ],
-            "AimedArrivalTime": "2027-01-01T09:18:00+01:00",
-            "ExpectedArrivalTime": "2027-01-01T09:18:00+01:00",
+            "AimedArrivalTime": "2027-01-01T09:38:00+01:00",
+            "ExpectedArrivalTime": "2027-01-01T09:38:00+01:00",
             "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2027-01-01T09:18:00+01:00",
-            "ExpectedDepartureTime": "2027-01-01T09:18:00+01:00",
+            "AimedDepartureTime": "2027-01-01T09:38:00+01:00",
+            "ExpectedDepartureTime": "2027-01-01T09:38:00+01:00",
             "StopPointRef": {
               "value": "TROC1"
             },
@@ -3837,8 +3841,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2027-01-01T08:20:55.577478374+01:00",
-        "ItemIdentifier": "3-TROC1-A-2027-01-01T09:18+01:00[Europe/Paris]"
+        "RecordedAtTime": "2027-01-01T08:34:26.670220344+01:00",
+        "ItemIdentifier": "3-TROC1-A-2027-01-01T09:38+01:00[Europe/Paris]"
       },
       {
         "MonitoringRef": {
