@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T00:50:39.447Z",
+  "fetchedAt": "2027-01-01T00:55:31.278Z",
   "stops": {
     "MGIN1": [
       {
@@ -270,6 +270,7 @@
           "FirstOrLastJourney": "unspecified",
           "Monitored": true,
           "MonitoredCall": {
+            "VehicleAtStop": true,
             "DestinationDisplay": [
               {
                 "value": "Marcel Paul",
@@ -277,10 +278,13 @@
               }
             ],
             "AimedArrivalTime": "2027-01-01T01:52:00+01:00",
-            "ExpectedArrivalTime": "2027-01-01T01:53:04+01:00",
+            "ExpectedArrivalTime": "2027-01-01T01:55:34+01:00",
             "ArrivalStatus": "delayed",
+            "ArrivalProximityText": {
+              "value": "Départ proche"
+            },
             "AimedDepartureTime": "2027-01-01T01:52:00+01:00",
-            "ExpectedDepartureTime": "2027-01-01T01:53:04+01:00",
+            "ExpectedDepartureTime": "2027-01-01T01:55:34+01:00",
             "StopPointRef": {
               "value": "MGIN1"
             },
@@ -293,80 +297,8 @@
             ]
           }
         },
-        "RecordedAtTime": "2027-01-01T01:40:13.758168422+01:00",
+        "RecordedAtTime": "2027-01-01T01:55:24.868976323+01:00",
         "ItemIdentifier": "3-MGIN1-A-2027-01-01T01:52+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "MGIN1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "2"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "54258546-CR_26_27-NW27JA15-Lu-Ma-Je-40-1101000"
-          },
-          "VehicleMode": [
-            "tram"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Orvault Grand Val - Gare de Pont Rousseau",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "OGVA1"
-          },
-          "DestinationName": [
-            {
-              "value": "Orvault Grand Val",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Orvault Grand Val",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Orvault Grand Val",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2027-01-01T01:52:00+01:00",
-            "ExpectedArrivalTime": "2027-01-01T01:53:07+01:00",
-            "ArrivalStatus": "delayed",
-            "AimedDepartureTime": "2027-01-01T01:52:00+01:00",
-            "ExpectedDepartureTime": "2027-01-01T01:53:07+01:00",
-            "StopPointRef": {
-              "value": "MGIN1"
-            },
-            "Order": 12,
-            "StopPointName": [
-              {
-                "value": "Mangin",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2027-01-01T01:49:29.845631213+01:00",
-        "ItemIdentifier": "2-MGIN1-A-2027-01-01T01:52+01:00[Europe/Paris]"
       }
     ],
     "MGIN2": [
@@ -903,78 +835,6 @@
             "DataFrameRef": {
               "value": "any"
             },
-            "DatedVehicleJourneyRef": "54252342-CR_26_27-NT27JA21-L-Ma-Me-J-00"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Hangar à Bananes - Gare Sud",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "A"
-            }
-          ],
-          "DestinationRef": {
-            "value": "HBAN1"
-          },
-          "DestinationName": [
-            {
-              "value": "Hangar à Bananes",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Hangar à Bananes",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Hangar à Bananes",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2027-01-01T01:52:00+01:00",
-            "ExpectedArrivalTime": "2027-01-01T01:51:53+01:00",
-            "ArrivalStatus": "early",
-            "AimedDepartureTime": "2027-01-01T01:52:00+01:00",
-            "ExpectedDepartureTime": "2027-01-01T01:51:53+01:00",
-            "StopPointRef": {
-              "value": "IDNA1"
-            },
-            "Order": 9,
-            "StopPointName": [
-              {
-                "value": "Île de Nantes",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2027-01-01T00:24:10.725689062+01:00",
-        "ItemIdentifier": "5-IDNA1-A-2027-01-01T01:52+01:00[Europe/Paris]"
-      },
-      {
-        "MonitoringRef": {
-          "value": "IDNA1"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "5"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
             "DatedVehicleJourneyRef": "54252343-CR_26_27-NT27JA21-L-Ma-Me-J-00"
           },
           "VehicleMode": [
@@ -1037,78 +897,6 @@
       }
     ],
     "GNRA4": [
-      {
-        "MonitoringRef": {
-          "value": "GNRA4"
-        },
-        "MonitoredVehicleJourney": {
-          "LineRef": {
-            "value": "36"
-          },
-          "FramedVehicleJourneyRef": {
-            "DataFrameRef": {
-              "value": "any"
-            },
-            "DatedVehicleJourneyRef": "54254300-CR_26_27-NT27JA21-L-Ma-Me-J-00"
-          },
-          "VehicleMode": [
-            "bus"
-          ],
-          "PublishedLineName": [
-            {
-              "value": "Greneraie - Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "DirectionName": [
-            {
-              "value": "R"
-            }
-          ],
-          "DestinationRef": {
-            "value": "XJAN1"
-          },
-          "DestinationName": [
-            {
-              "value": "Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "VehicleJourneyName": [
-            {
-              "value": "Croix Jeannette",
-              "lang": "fr"
-            }
-          ],
-          "FirstOrLastJourney": "unspecified",
-          "Monitored": true,
-          "MonitoredCall": {
-            "DestinationDisplay": [
-              {
-                "value": "Croix Jeannette",
-                "lang": "fr"
-              }
-            ],
-            "AimedArrivalTime": "2027-01-01T01:52:00+01:00",
-            "ExpectedArrivalTime": "2027-01-01T01:52:00+01:00",
-            "ArrivalStatus": "onTime",
-            "AimedDepartureTime": "2027-01-01T01:52:00+01:00",
-            "ExpectedDepartureTime": "2027-01-01T01:52:00+01:00",
-            "StopPointRef": {
-              "value": "GNRA4"
-            },
-            "Order": 1,
-            "StopPointName": [
-              {
-                "value": "Greneraie",
-                "lang": "fr"
-              }
-            ]
-          }
-        },
-        "RecordedAtTime": "2027-01-01T00:48:41.904711086+01:00",
-        "ItemIdentifier": "36-GNRA4-R-2027-01-01T01:52+01:00[Europe/Paris]"
-      },
       {
         "MonitoringRef": {
           "value": "GNRA4"
